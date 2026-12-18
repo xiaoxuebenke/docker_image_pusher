@@ -14,8 +14,8 @@ getarcaneapp/manager:v3.2.0
 # === 数据底座 ===
 ghcr.io/cloudnative-pg/cloudnative-pg:1.31.0
 ghcr.io/cloudnative-pg/postgresql:19.0-system-trixie
-clickhouse/clickhouse-server:26.12
-clickhouse/clickhouse-keeper:26.12
+clickhouse/clickhouse-server:26.9
+clickhouse/clickhouse-keeper:26.9
 victoriametrics/victoria-metrics:v1.158.0
 victoriametrics/vmagent:v1.158.0
 victoriametrics/vmauth:v1.158.0
