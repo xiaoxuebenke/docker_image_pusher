@@ -21,7 +21,7 @@ victoriametrics/vmagent:v1.158.0
 victoriametrics/vmauth:v1.158.0
 valkey/valkey:9.2.2
 # === 可观测采集 ===
-grafana/beyla:v3.46
+docker.1ms.run/grafana/beyla:3.46
 grafana/alloy:v1.23.0
 timberio/vector:v0.64.0
 prom/blackbox-exporter:v0.30.0
