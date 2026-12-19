@@ -1,30 +1,30 @@
 #gitlab/gitlab-ce:latest
 # === 编排管控与底座 ===
-rancher/rancher:v2.16.0
-traefik:v3.8.2
-quay.io/jetstack/cert-manager-controller:v1.22.0
-quay.io/jetstack/cert-manager-webhook:v1.22.0
-quay.io/jetstack/cert-manager-cainjector:v1.22.0
-longhornio/longhorn-manager:v1.13.1
-longhornio/longhorn-engine:v1.13.1
-longhornio/longhorn-ui:v1.13.1
-longhornio/longhorn-instance-manager:v1.13.1
-chrislusf/seaweedfs:4.58
-getarcaneapp/manager:v3.2.0
+rancher/rancher-server:v2.16.0
+#traefik:v3.8.2
+#quay.io/jetstack/cert-manager-controller:v1.22.0
+#quay.io/jetstack/cert-manager-webhook:v1.22.0
+#quay.io/jetstack/cert-manager-cainjector:v1.22.0
+#longhornio/longhorn-manager:v1.13.1
+#longhornio/longhorn-engine:v1.13.1
+#longhornio/longhorn-ui:v1.13.1
+#longhornio/longhorn-instance-manager:v1.13.1
+#chrislusf/seaweedfs:4.58
+#getarcaneapp/manager:v3.2.0
 # === 数据底座 ===
-ghcr.io/cloudnative-pg/cloudnative-pg:1.31.0
-ghcr.io/cloudnative-pg/postgresql:19.0-system-trixie
-clickhouse/clickhouse-server:26.9
-clickhouse/clickhouse-keeper:26.9
-victoriametrics/victoria-metrics:v1.158.0
-victoriametrics/vmagent:v1.158.0
-victoriametrics/vmauth:v1.158.0
-valkey/valkey:9.2.2
+#ghcr.io/cloudnative-pg/cloudnative-pg:1.31.0
+#ghcr.io/cloudnative-pg/postgresql:19.0-system-trixie
+#clickhouse/clickhouse-server:26.9
+#clickhouse/clickhouse-keeper:26.9
+#victoriametrics/victoria-metrics:v1.158.0
+#victoriametrics/vmagent:v1.158.0
+#victoriametrics/vmauth:v1.158.0
+#valkey/valkey:9.2.2
 # === 可观测采集 ===
-grafana/beyla:3.46
-grafana/alloy:v1.23.0
-timberio/vector:0.64.X-alpine
-prom/blackbox-exporter:v0.30.0
-grafana/grafana:13.4.0
+#grafana/beyla:3.46
+#grafana/alloy:v1.23.0
+#timberio/vector:0.64.X-alpine
+#prom/blackbox-exporter:v0.30.0
+#grafana/grafana:13.4.0
 # === 日志检索 ===
-victoriametrics/victoria-logs:v1.56.0
+#victoriametrics/victoria-logs:v1.56.0
